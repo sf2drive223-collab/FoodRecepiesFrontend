@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+*.log
+sheet.jpg
+ios/
+.env*
+
+!.env.example
+*.zip

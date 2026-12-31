@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "My Recipe Book",
+    "slug": "my-recipe-book",
+    "scheme": "myrecipebook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "web"],
+    "web": { "bundler": "metro" },
+    "ios": { "bundleIdentifier": "com.myrecipebook.personal" },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Select a photo for your cookbook or profile.",
+          "microphonePermission": false,
+          "cameraPermission": false
+        }
+      ]
+    ]
+  }
+}
